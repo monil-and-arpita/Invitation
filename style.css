@@ -1034,7 +1034,23 @@ html:not(.js) .closed{display:none}
 .rsvp-phone{margin:.15rem 0 0;font-size:.95rem;letter-spacing:.06em}
 .rsvp-phone a{color:var(--maroon);text-decoration:none}
 .rsvp-by{margin:1rem 0 0;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}
-.rsvp-actions{display:flex;flex-direction:column;align-items:center;gap:.8rem;margin-top:1.4rem}
+.rsvp-actions{display:flex;flex-direction:column;align-items:center;gap:.65rem;margin:1.5rem auto 0;max-width:340px;padding:1.15rem 1rem 1.3rem;border-radius:14px;background:rgba(255,255,255,.55);border:1px solid rgba(214,173,87,.38)}
+.rsvp-form-title{margin:0 0 .15rem;font-family:var(--serif);font-size:1.15rem;font-weight:600;color:var(--maroon)}
+.rsvp-fields{display:flex;gap:.55rem;width:100%;max-width:320px;margin-bottom:.35rem;text-align:left}
+.rsvp-field{flex:1;min-width:0;display:flex;flex-direction:column;gap:.22rem}
+.rsvp-field span{font-size:.72rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:var(--maroon);padding-left:.15rem}
+.rsvp-input{width:100%;padding:.55rem .75rem;border-radius:10px;border:1px solid rgba(214,173,87,.75);background:rgba(255,255,255,.78);color:var(--maroon);font:inherit;font-size:16px}
+.rsvp-input::placeholder{color:#8E6A6D}
+.rsvp-input:focus{outline:2px solid var(--gold);outline-offset:1px;background:#fff}
+.rsvp-num{flex:0 0 110px}
+.rsvp-num .rsvp-input{text-align:center}
+.rsvp-days{display:flex;flex-wrap:nowrap;justify-content:center;gap:.32rem;width:100%;margin-bottom:.45rem}
+.rsvp-day{padding:.38rem .52rem;border-radius:999px;border:1px solid rgba(214,173,87,.75);background:rgba(255,255,255,.6);color:var(--maroon);font:inherit;font-size:.7rem;letter-spacing:.01em;white-space:nowrap;cursor:pointer;transition:background .2s,color .2s}
+.rsvp-day.on{background:var(--maroon);color:var(--ivory);border-color:var(--maroon);font-weight:500}
+.rsvp-cue{margin:0;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--maroon)}
+#rsvp-wa{border-color:var(--gold);font-weight:600;animation:waPulse 2.4s ease-in-out infinite}
+@keyframes waPulse{0%,100%{box-shadow:0 0 0 0 rgba(214,173,87,.55)}50%{box-shadow:0 0 0 8px rgba(214,173,87,0)}}
+@media (prefers-reduced-motion:reduce){#rsvp-wa{animation:none}}
 .rsvp-actions:empty{display:none}
 .rsvp-note{margin:1.3rem auto 0;max-width:28ch;font-size:.85rem;font-style:italic;opacity:.8}
 

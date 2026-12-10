@@ -22,7 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=Amita:wght@400;700&family=Noto+Serif+Devanagari:wght@500&display=swap" rel="stylesheet">
 <!-- "js" lets the CSS start with the scroll sealed; "sealed" locks page scroll until the seal is tapped -->
 <script>document.documentElement.className+=' js sealed'</script>
-<link rel="stylesheet" href="style.css?v=76">
+<link rel="stylesheet" href="style.css?v=77">
 </head>
 <body data-countdown="2027-01-18T13:15:00+05:30" data-place="Mewar Bhavan, Near Kamli Ghat, Deogarh, Rajasthan">
 
@@ -357,16 +357,33 @@
        data-deadline = reply-by date text (e.g. 10 January 2027)
      ▼▼ SIDE-SPECIFIC (bride side): these three values will differ per version. ▼▼ -->
 <div id="rsvp">
-<section class="band rsvp" aria-labelledby="rsvp-title" data-whatsapp="918239428710" data-form="" data-deadline="">
+<section class="band rsvp" aria-labelledby="rsvp-title" data-whatsapp="919925830807" data-form="" data-deadline="">
   <div class="petals" aria-hidden="true"></div>
   <div class="sec">
     <h2 id="rsvp-title" class="sec-title">RSVP</h2>
     <img class="orn" src="assets/border-filigree.webp" alt="" width="900" height="79" loading="lazy">
     <p class="sec-sub">We would be delighted to know your plans. Please share your schedule with us so we can plan accordingly.</p>
-    <p class="rsvp-who">Monil Maheshwari</p>
-    <p class="rsvp-phone"><a href="tel:+918239428710">82394 28710</a></p>
+    <p class="rsvp-who">Ashok Kumar Dad</p>
+    <p class="rsvp-phone"><a href="tel:+919925830807">99258 30807</a></p>
     <p class="rsvp-by" id="rsvp-by" hidden></p>
     <div class="rsvp-actions">
+      <p class="rsvp-form-title">Share your details</p>
+      <div class="rsvp-fields">
+        <label class="rsvp-field">
+          <span>Name</span>
+          <input class="rsvp-input" id="rsvp-name" type="text" placeholder="Your name" autocomplete="name">
+        </label>
+        <label class="rsvp-field rsvp-num">
+          <span>No. of Guests</span>
+          <input class="rsvp-input" id="rsvp-guests" type="number" min="1" max="50" inputmode="numeric" placeholder="e.g. 2">
+        </label>
+      </div>
+      <div class="rsvp-days" role="group" aria-label="Joining on">
+        <button class="rsvp-day on" type="button" data-day="Both days (17th &amp; 18th Jan)" aria-pressed="true">✓ Both days (17 &amp; 18)</button>
+        <button class="rsvp-day" type="button" data-day="17th Jan only" aria-pressed="false">17th only</button>
+        <button class="rsvp-day" type="button" data-day="18th Jan only" aria-pressed="false">18th only</button>
+      </div>
+      <p class="rsvp-cue">Tap below to send the details ↓</p>
       <a class="btn" id="rsvp-wa" href="#" target="_blank" rel="noopener" hidden>RSVP on WhatsApp</a>
       <a class="btn" id="rsvp-form" href="#" target="_blank" rel="noopener" hidden>RSVP online</a>
     </div>
@@ -401,6 +418,6 @@
   </button>
 </div>
 <audio id="bgm" src="assets/wedding-instrumental.mp3?v=1" loop preload="none"></audio>
-<script src="script.js?v=8"></script>
+<script src="script.js?v=9"></script>
 </body>
 </html>

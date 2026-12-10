@@ -199,12 +199,36 @@
 
   if (wa) {
     var a = document.getElementById('rsvp-wa');
-    a.href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent(
-      'Hi! Excited to share my plans for the celebrations.\n\n' +
-      'Name:\n' +
-      'Number of guests:\n' +
-      'Joining on: [Both days (17th & 18th) / 17th only / 18th only]'
-    );
+    var nameIn = document.getElementById('rsvp-name');
+    var guestsIn = document.getElementById('rsvp-guests');
+    var days = box.querySelectorAll('.rsvp-day');
+    var chosen = 'Both days (17th & 18th Jan)';
+    function setWaLink() {
+      var nm = nameIn ? nameIn.value.trim() : '';
+      var gs = guestsIn ? guestsIn.value.trim() : '';
+      a.href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent(
+        'Hi! Excited to share my plans for the celebrations.\n\n' +
+        'Name: ' + nm + '\n' +
+        'Number of guests: ' + gs + '\n' +
+        'Joining on: \u2705 ' + chosen
+      );
+    }
+    if (nameIn) nameIn.addEventListener('input', setWaLink);
+    if (guestsIn) guestsIn.addEventListener('input', setWaLink);
+    days.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        chosen = btn.getAttribute('data-day') || chosen;
+        days.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle('on', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+          var raw = b.textContent.replace(/^✓\s*/, '');
+          b.textContent = (on ? '✓ ' : '') + raw;
+        });
+        setWaLink();
+      });
+    });
+    setWaLink();
     a.hidden = false; shown = true;
   }
   if (form) {
