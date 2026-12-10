@@ -349,9 +349,10 @@ html.sealed .nav{opacity:0;visibility:hidden}     /* not shown during the openin
 .family-hosts{                                /* the parents' names, set apart from the sentence */
   margin:.45rem 0 .5rem;
   font-family:var(--serif);
-  font-size:1.32rem;
+  font-size:clamp(1rem, 4.7vw, 1.32rem);
   font-weight:600;
   line-height:1.35;
+  white-space:nowrap;
   color:#B5483F;
 }
 .family-request{
